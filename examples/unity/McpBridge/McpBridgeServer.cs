@@ -69,8 +69,8 @@ namespace McpBridge
                 {
                     client = _listener.AcceptTcpClient();
 
-                    using var stream = client.GetStream();
-                    using var reader = new System.IO.StreamReader(stream, Encoding.UTF8, false, 4096, leaveOpen: true);
+                    var stream = client.GetStream();
+                    var reader = new System.IO.StreamReader(stream, Encoding.UTF8, false, 4096, leaveOpen: true);
 
                     var line = reader.ReadLine();
                     if (string.IsNullOrWhiteSpace(line))

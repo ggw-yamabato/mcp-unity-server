@@ -45,7 +45,7 @@ namespace McpBridge
                         return JsonUtility.ToJson(new Response
                         {
                             ok = true,
-                            payload = $"{{\"isCompiling\":{(CompilationPipeline.isCompiling ? "true" : "false")},\"isPlaying\":{(EditorApplication.isPlaying ? "true" : "false")}}}"
+                            payload = $"{{\"isCompiling\":{(EditorApplication.isCompiling ? "true" : "false")},\"isPlaying\":{(EditorApplication.isPlaying ? "true" : "false")}}}"
                         });
                     case "compile_check":
                         return CompileCheck(req);
@@ -66,7 +66,7 @@ namespace McpBridge
             var timeoutMs = req.timeoutMs <= 0 ? 120_000 : req.timeoutMs;
             var start = Environment.TickCount;
 
-            while (CompilationPipeline.isCompiling)
+            while (EditorApplication.isCompiling)
             {
                 if (Environment.TickCount - start > timeoutMs)
                 {
