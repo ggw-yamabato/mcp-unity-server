@@ -19,13 +19,13 @@ pip install -e .
 ## Run
 
 ```bash
-MCP_UNITY_HOST=127.0.0.1 MCP_UNITY_PORT=5555 mcp-unity
+MCP_UNITY_HOST=127.0.0.1 MCP_UNITY_PORT=17777 mcp-unity
 ```
 
 ## Environment
 
 - `MCP_UNITY_HOST` (default: `127.0.0.1`)
-- `MCP_UNITY_PORT` (default: `5555`)
+- `MCP_UNITY_PORT` (default: `17777`)
 - `MCP_UNITY_TIMEOUT` (seconds, default: `5.0`)
 - `MCP_UNITY_ALLOWLIST` (comma-separated commands; default built-in list)
 

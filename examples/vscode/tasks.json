@@ -8,7 +8,7 @@
       "options": {
         "env": {
           "MCP_UNITY_HOST": "127.0.0.1",
-          "MCP_UNITY_PORT": "5555"
+          "MCP_UNITY_PORT": "17777"
         }
       },
       "problemMatcher": []

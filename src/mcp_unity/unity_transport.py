@@ -8,7 +8,7 @@ import socket
 from typing import Any
 
 DEFAULT_HOST = "127.0.0.1"
-DEFAULT_PORT = 5555
+DEFAULT_PORT = 17777
 DEFAULT_TIMEOUT = 5.0
 
 
